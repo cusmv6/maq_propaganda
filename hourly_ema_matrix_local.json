@@ -1,0 +1,334 @@
+{
+  "imoveis_luxo:4:8:quiet luxury": {
+    "ema_score": 49.58,
+    "real_sample_count": 1,
+    "sum_real_scores": 45.37,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "moda_haute_couture:3:19:monocromático texturizado": 50.85,
+  "moda_haute_couture:5:8:quiet luxury": 58.49,
+  "imoveis_luxo:1:19:monocromático texturizado": 52.72,
+  "estetica_vip:5:8:quiet luxury": 58.57,
+  "imoveis_luxo:5:21:neo-clássico com metais": 47.62,
+  "estetica_vip:0:12:neo-clássico com metais": 54.34,
+  "alta_gastronomia:5:12:neo-clássico com metais": 59.2,
+  "imoveis_luxo:5:12:neo-clássico com metais": 62.41,
+  "moda_haute_couture:4:21:quiet luxury": 62.3,
+  "alta_gastronomia:0:21:monocromático texturizado": 46.09,
+  "estetica_vip:4:8:neo-clássico com metais": 51.87,
+  "moda_haute_couture:0:21:neo-clássico com metais": 57.15,
+  "alta_gastronomia:3:21:quiet luxury": 53.22,
+  "private_wealth:3:12:monocromático texturizado": 69.41,
+  "alta_gastronomia:0:12:monocromático texturizado": {
+    "ema_score": 51.07,
+    "real_sample_count": 2,
+    "sum_real_scores": 112.79,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "moda_haute_couture:3:8:neo-clássico com metais": 59.7,
+  "imoveis_luxo:5:8:neo-clássico com metais": 61.8,
+  "moda_haute_couture:1:19:neo-clássico com metais": {
+    "ema_score": 49.05,
+    "real_sample_count": 1,
+    "sum_real_scores": 39.57,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "private_wealth:2:8:monocromático texturizado": 60.76,
+  "moda_haute_couture:6:8:monocromático texturizado": 63.88,
+  "imoveis_luxo:1:8:quiet luxury": 49.97,
+  "alta_gastronomia:4:19:neo-clássico com metais": 50.04,
+  "alta_gastronomia:1:8:neo-clássico com metais": 46.68,
+  "estetica_vip:2:19:monocromático texturizado": 45.41,
+  "alta_gastronomia:0:8:quiet luxury": 62.47,
+  "imoveis_luxo:5:19:neo-clássico com metais": 42.01,
+  "estetica_vip:5:21:monocromático texturizado": 59.55,
+  "imoveis_luxo:5:12:monocromático texturizado": 46.04,
+  "moda_haute_couture:2:12:monocromático texturizado": 43.32,
+  "alta_gastronomia:2:12:neo-clássico com metais": 66.91,
+  "alta_gastronomia:5:8:neo-clássico com metais": {
+    "ema_score": 48.43,
+    "real_sample_count": 1,
+    "sum_real_scores": 32.72,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "imoveis_luxo:6:8:quiet luxury": 48.66,
+  "moda_haute_couture:5:19:monocromático texturizado": 46.57,
+  "imoveis_luxo:1:21:monocromático texturizado": 61.76,
+  "imoveis_luxo:1:19:neo-clássico com metais": 56.91,
+  "moda_haute_couture:6:8:neo-clássico com metais": 60.76,
+  "moda_haute_couture:1:8:neo-clássico com metais": 55.12,
+  "private_wealth:2:19:monocromático texturizado": {
+    "ema_score": 54.1,
+    "real_sample_count": 1,
+    "sum_real_scores": 95.14,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "imoveis_luxo:0:21:neo-clássico com metais": 56.59,
+  "private_wealth:0:8:monocromático texturizado": 49.24,
+  "moda_haute_couture:0:21:quiet luxury": 42.63,
+  "estetica_vip:3:21:quiet luxury": 45.28,
+  "estetica_vip:0:21:neo-clássico com metais": 61.87,
+  "moda_haute_couture:2:8:quiet luxury": 42.82,
+  "moda_haute_couture:2:19:neo-clássico com metais": 59.28,
+  "imoveis_luxo:5:12:quiet luxury": 51.75,
+  "imoveis_luxo:1:19:quiet luxury": 52.08,
+  "moda_haute_couture:3:12:quiet luxury": 43.65,
+  "private_wealth:4:21:quiet luxury": 58.49,
+  "alta_gastronomia:4:21:neo-clássico com metais": 45.79,
+  "moda_haute_couture:6:19:quiet luxury": 51.87,
+  "estetica_vip:6:12:monocromático texturizado": 41.21,
+  "estetica_vip:1:21:monocromático texturizado": 43.63,
+  "private_wealth:5:19:neo-clássico com metais": 60.02,
+  "imoveis_luxo:3:19:neo-clássico com metais": 59.46,
+  "estetica_vip:5:12:monocromático texturizado": 55.32,
+  "private_wealth:5:12:monocromático texturizado": 54.97,
+  "alta_gastronomia:2:12:quiet luxury": 58.31,
+  "imoveis_luxo:3:21:quiet luxury": 47.18,
+  "alta_gastronomia:4:12:quiet luxury": 53.85,
+  "moda_haute_couture:5:21:quiet luxury": 49.9,
+  "alta_gastronomia:0:21:quiet luxury": 53.83,
+  "estetica_vip:1:21:neo-clássico com metais": 44.64,
+  "alta_gastronomia:1:12:neo-clássico com metais": 48.1,
+  "private_wealth:4:21:neo-clássico com metais": 62.22,
+  "moda_haute_couture:2:19:monocromático texturizado": 56.24,
+  "imoveis_luxo:0:21:quiet luxury": 57.75,
+  "private_wealth:0:19:monocromático texturizado": 58.78,
+  "moda_haute_couture:2:8:monocromático texturizado": 46.22,
+  "private_wealth:5:21:monocromático texturizado": 41.49,
+  "estetica_vip:6:8:neo-clássico com metais": 56.26,
+  "private_wealth:4:8:monocromático texturizado": {
+    "ema_score": 48.43,
+    "real_sample_count": 1,
+    "sum_real_scores": 32.73,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "moda_haute_couture:0:19:quiet luxury": 59.66,
+  "moda_haute_couture:0:19:neo-clássico com metais": 44.16,
+  "alta_gastronomia:0:21:neo-clássico com metais": 43.84,
+  "alta_gastronomia:2:8:monocromático texturizado": {
+    "ema_score": 53.8,
+    "real_sample_count": 1,
+    "sum_real_scores": 91.8,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "private_wealth:3:19:quiet luxury": 49.8,
+  "estetica_vip:6:21:quiet luxury": 55.11,
+  "moda_haute_couture:4:19:quiet luxury": 47.24,
+  "moda_haute_couture:5:12:neo-clássico com metais": 56.73,
+  "moda_haute_couture:3:12:monocromático texturizado": {
+    "ema_score": 47.4,
+    "real_sample_count": 1,
+    "sum_real_scores": 21.44,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "private_wealth:4:21:monocromático texturizado": 46.27,
+  "private_wealth:3:21:quiet luxury": 50.15,
+  "alta_gastronomia:4:19:quiet luxury": 57.73,
+  "alta_gastronomia:6:19:monocromático texturizado": 41.31,
+  "alta_gastronomia:4:21:monocromático texturizado": 70.82,
+  "private_wealth:5:8:quiet luxury": 63.12,
+  "estetica_vip:0:12:quiet luxury": 43.18,
+  "estetica_vip:0:21:monocromático texturizado": 54.21,
+  "alta_gastronomia:3:19:monocromático texturizado": {
+    "ema_score": 48.05,
+    "real_sample_count": 1,
+    "sum_real_scores": 28.57,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "alta_gastronomia:6:12:quiet luxury": 52.31,
+  "private_wealth:3:19:neo-clássico com metais": 43.1,
+  "alta_gastronomia:1:8:quiet luxury": 41.75,
+  "alta_gastronomia:1:12:quiet luxury": 55.81,
+  "estetica_vip:4:19:quiet luxury": 55.48,
+  "moda_haute_couture:3:19:neo-clássico com metais": 42.86,
+  "estetica_vip:2:8:neo-clássico com metais": 51.25,
+  "moda_haute_couture:2:21:neo-clássico com metais": 55.42,
+  "moda_haute_couture:1:12:neo-clássico com metais": 58.59,
+  "moda_haute_couture:2:21:quiet luxury": {
+    "ema_score": 48.56,
+    "real_sample_count": 1,
+    "sum_real_scores": 34.16,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "imoveis_luxo:3:19:quiet luxury": 42.11,
+  "imoveis_luxo:4:12:monocromático texturizado": 60.64,
+  "alta_gastronomia:4:8:neo-clássico com metais": {
+    "ema_score": 47.61,
+    "real_sample_count": 1,
+    "sum_real_scores": 23.7,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "estetica_vip:2:8:monocromático texturizado": 59.59,
+  "moda_haute_couture:4:19:neo-clássico com metais": {
+    "ema_score": 49.96,
+    "real_sample_count": 1,
+    "sum_real_scores": 49.51,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "moda_haute_couture:4:8:neo-clássico com metais": 62.7,
+  "alta_gastronomia:2:8:quiet luxury": {
+    "ema_score": 54.16,
+    "real_sample_count": 2,
+    "sum_real_scores": 149.86,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "private_wealth:0:8:quiet luxury": 49.55,
+  "estetica_vip:1:8:monocromático texturizado": 54.07,
+  "estetica_vip:0:8:monocromático texturizado": 42.68,
+  "imoveis_luxo:2:19:neo-clássico com metais": {
+    "ema_score": 53.64,
+    "real_sample_count": 1,
+    "sum_real_scores": 90.06,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "private_wealth:6:12:neo-clássico com metais": {
+    "ema_score": 49.87,
+    "real_sample_count": 1,
+    "sum_real_scores": 48.56,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "estetica_vip:2:12:quiet luxury": 56.63,
+  "estetica_vip:2:21:quiet luxury": 59.98,
+  "estetica_vip:2:12:monocromático texturizado": {
+    "ema_score": 51.12,
+    "real_sample_count": 1,
+    "sum_real_scores": 62.3,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "alta_gastronomia:2:19:quiet luxury": 51.23,
+  "estetica_vip:1:19:monocromático texturizado": 50.11,
+  "estetica_vip:3:12:monocromático texturizado": 49.82,
+  "moda_haute_couture:4:8:quiet luxury": 41.71,
+  "alta_gastronomia:5:21:neo-clássico com metais": {
+    "ema_score": 53.09,
+    "real_sample_count": 1,
+    "sum_real_scores": 83.98,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "alta_gastronomia:1:8:monocromático texturizado": {
+    "ema_score": 50.31,
+    "real_sample_count": 1,
+    "sum_real_scores": 53.4,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "alta_gastronomia:3:21:monocromático texturizado": {
+    "ema_score": 51.2,
+    "real_sample_count": 1,
+    "sum_real_scores": 63.21,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "imoveis_luxo:3:12:neo-clássico com metais": {
+    "ema_score": 54.35,
+    "real_sample_count": 1,
+    "sum_real_scores": 97.81,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "private_wealth:0:19:neo-clássico com metais": {
+    "ema_score": 47.74,
+    "real_sample_count": 1,
+    "sum_real_scores": 25.19,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "alta_gastronomia:1:21:monocromático texturizado": {
+    "ema_score": 52.99,
+    "real_sample_count": 1,
+    "sum_real_scores": 82.86,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "alta_gastronomia:5:21:monocromático texturizado": {
+    "ema_score": 54.13,
+    "real_sample_count": 1,
+    "sum_real_scores": 95.42,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "imoveis_luxo:4:12:quiet luxury": {
+    "ema_score": 48.7,
+    "real_sample_count": 1,
+    "sum_real_scores": 35.69,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "moda_haute_couture:6:8:quiet luxury": {
+    "ema_score": 53.27,
+    "real_sample_count": 1,
+    "sum_real_scores": 86.0,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "estetica_vip:0:19:quiet luxury": {
+    "ema_score": 48.76,
+    "real_sample_count": 1,
+    "sum_real_scores": 36.33,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "moda_haute_couture:5:12:quiet luxury": {
+    "ema_score": 50.97,
+    "real_sample_count": 1,
+    "sum_real_scores": 60.62,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "estetica_vip:6:8:monocromático texturizado": {
+    "ema_score": 48.67,
+    "real_sample_count": 1,
+    "sum_real_scores": 35.37,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "imoveis_luxo:2:8:neo-clássico com metais": {
+    "ema_score": 50.64,
+    "real_sample_count": 1,
+    "sum_real_scores": 56.99,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "estetica_vip:4:12:neo-clássico com metais": {
+    "ema_score": 52.05,
+    "real_sample_count": 1,
+    "sum_real_scores": 72.51,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "imoveis_luxo:4:12:neo-clássico com metais": {
+    "ema_score": 49.65,
+    "real_sample_count": 1,
+    "sum_real_scores": 46.11,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "private_wealth:1:21:neo-clássico com metais": {
+    "ema_score": 52.1,
+    "real_sample_count": 1,
+    "sum_real_scores": 73.12,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "moda_haute_couture:1:21:monocromático texturizado": {
+    "ema_score": 48.56,
+    "real_sample_count": 1,
+    "sum_real_scores": 34.21,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "estetica_vip:0:19:monocromático texturizado": {
+    "ema_score": 53.81,
+    "real_sample_count": 1,
+    "sum_real_scores": 91.88,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "private_wealth:2:12:monocromático texturizado": {
+    "ema_score": 51.43,
+    "real_sample_count": 1,
+    "sum_real_scores": 65.7,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "private_wealth:6:19:quiet luxury": {
+    "ema_score": 50.81,
+    "real_sample_count": 1,
+    "sum_real_scores": 58.9,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "estetica_vip:5:8:monocromático texturizado": {
+    "ema_score": 52.37,
+    "real_sample_count": 1,
+    "sum_real_scores": 76.11,
+    "mode": "BAYESIAN_SMOOTHING"
+  },
+  "estetica_vip:4:19:neo-clássico com metais": {
+    "ema_score": 53.74,
+    "real_sample_count": 1,
+    "sum_real_scores": 91.17,
+    "mode": "BAYESIAN_SMOOTHING"
+  }
+}

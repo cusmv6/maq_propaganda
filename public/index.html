@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Máquina de Propaganda Gratuita — Classe A Edition</title>
+  
+  <!-- Tipografias de Alta Costura do Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Cinzel:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header Luxury Navigation -->
+  <header class="luxury-header">
+    <div class="header-container">
+      <div class="brand">
+        <span class="brand-badge">HAUTE AUTOMATION</span>
+        <h1 class="brand-title">Máquina de Propaganda</h1>
+        <p class="brand-subtitle">Estúdio de Direção de Arte Editorial • Preservando a Autenticidade do Produto Real</p>
+      </div>
+      <div class="header-status">
+        <div class="status-item">
+          <span class="status-dot green"></span>
+          <span>Gemini Free API: <strong>Resiliente (429 Retry)</strong></span>
+        </div>
+        <div class="status-item">
+          <span class="status-dot gold"></span>
+          <span>Supabase Staging: <strong>Auto-Purge (0 MB)</strong></span>
+        </div>
+        <div class="status-item">
+          <span class="status-dot green"></span>
+          <span>Meta Graph API: <strong>Pronto</strong></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Container Principal -->
+  <main class="app-container">
+
+    <!-- Stepper Navigation Header -->
+    <nav class="luxury-stepper">
+      <div class="step-tab active" data-step="1">
+        <span class="step-num">01</span>
+        <span class="step-label">Upload Mídia</span>
+      </div>
+      <div class="step-divider"></div>
+      <div class="step-tab" data-step="2">
+        <span class="step-num">02</span>
+        <span class="step-label">Quiz Classe A</span>
+      </div>
+      <div class="step-divider"></div>
+      <div class="step-tab" data-step="3">
+        <span class="step-num">03</span>
+        <span class="step-label">Inteligência Preditiva</span>
+      </div>
+      <div class="step-divider"></div>
+      <div class="step-tab" data-step="4">
+        <span class="step-num">04</span>
+        <span class="step-label">Escolha do Mockup</span>
+      </div>
+      <div class="step-divider"></div>
+      <div class="step-tab" data-step="5">
+        <span class="step-num">05</span>
+        <span class="step-label">Disparo & Fila</span>
+      </div>
+    </nav>
+
+    <!-- ETAPA 1: UPLOAD DE MÍDIA -->
+    <section id="step-1-content" class="step-panel active">
+      <div class="panel-header">
+        <span class="section-tag">ETAPA 01</span>
+        <h2>Upload da Fotografia Real do Produto</h2>
+        <p>Selecione a foto ou vídeo autêntico do seu produto/serviço que receberá a diagramação de alta costura.</p>
+      </div>
+
+      <div class="luxury-transparency-box">
+        <span class="box-icon">✨</span>
+        <p><strong>Estúdio de Direção de Arte Editorial:</strong> Valorizamos a autenticidade do seu produto real. Nossa tecnologia aplica diagramação de alta costura no formato nativo do Instagram (1080x1350 px — 4:5), tratamento de cor e tipografia nobre preservando a verdade da sua marca.</p>
+      </div>
+
+      <div class="upload-dropzone" id="dropzone">
+        <input type="file" id="file-input" accept="image/*,video/*" class="file-hidden">
+        <div class="dropzone-content" id="dropzone-placeholder">
+          <div class="dropzone-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <polyline points="21 15 16 10 5 21"></polyline>
+            </svg>
+          </div>
+          <h3>Arraste sua foto/vídeo de produto aqui</h3>
+          <p>ou clique para explorar arquivos do dispositivo (PNG, JPG, MP4, MOV)</p>
+          <span class="btn-luxury-outline">Selecionar Mídia</span>
+        </div>
+
+        <div class="media-preview-box hidden" id="media-preview-box">
+          <img id="image-preview" class="media-element hidden" src="" alt="Preview Mídia">
+          <video id="video-preview" class="media-element hidden" controls></video>
+          <div class="media-overlay-info">
+            <span id="file-name-label">imagem_produto.jpg</span>
+            <button type="button" class="btn-text-gold" id="btn-remove-media">Substituir Mídia</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-actions">
+        <button type="button" class="btn-luxury" id="btn-to-step-2">Avançar para o Quiz Visual &rarr;</button>
+      </div>
+    </section>
+
+    <!-- ETAPA 2: QUIZ VISUAL CLASSE A -->
+    <section id="step-2-content" class="step-panel">
+      <div class="panel-header">
+        <span class="section-tag">ETAPA 02</span>
+        <h2>Quiz Visual de Filtro Rápido (Diretrizes Classe A)</h2>
+        <p>Responda às 4 perguntas de curadoria para calibrar os prompts da IA de estilo e o motor de tráfego local.</p>
+      </div>
+
+      <form id="quiz-form" class="quiz-grid">
+
+        <!-- Pergunta 1: Nicho -->
+        <div class="quiz-card">
+          <span class="quiz-q-num">Q1</span>
+          <label class="quiz-label">Qual o seu Setor / Modelo de Negócio?</label>
+          <select id="quiz-nicho" class="luxury-select" required>
+            <option value="imoveis_luxo">Imóveis de Alto Padrão / Coberturas & Mansões</option>
+            <option value="alta_gastronomia">Alta Gastronomia & Restô-Bars Exclusivos</option>
+            <option value="private_wealth">Private Wealth Management & Family Office</option>
+            <option value="moda_haute_couture">Haute Couture, Joalheria & Relojoaria Fina</option>
+            <option value="estetica_vip">Clínicas de Estética Avançada & Spa VIP</option>
+          </select>
+        </div>
+
+        <!-- Pergunta 2: Estilo Visual -->
+        <div class="quiz-card">
+          <span class="quiz-q-num">Q2</span>
+          <label class="quiz-label">Estilo Visual do Mockup (Foco Alta Renda):</label>
+          <div class="style-options">
+            <label class="style-radio-card active">
+              <input type="radio" name="quiz-estilo" value="Quiet Luxury" checked>
+              <div class="radio-content">
+                <strong>Quiet Luxury</strong>
+                <p>Minimalismo absoluto, espaço negativo generoso, fontes serifadas finas e tons sóbrios.</p>
+              </div>
+            </label>
+
+            <label class="style-radio-card">
+              <input type="radio" name="quiz-estilo" value="Monocromático Texturizado">
+              <div class="radio-content">
+                <strong>Monocromático Texturizado</strong>
+                <p>Paleta restrita, relevos em papel de alta gramatura, efeitos de luz dramáticos.</p>
+              </div>
+            </label>
+
+            <label class="style-radio-card">
+              <input type="radio" name="quiz-estilo" value="Neo-Clássico com Metais">
+              <div class="radio-content">
+                <strong>Neo-Clássico com Metais</strong>
+                <p>Simetria europeia com detalhes em ouro envelhecido e prata escovada.</p>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Pergunta 3: Ancoragem de Valor -->
+        <div class="quiz-card">
+          <span class="quiz-q-num">Q3</span>
+          <label class="quiz-label">Qual o pilar de Ancoragem de Valor principal?</label>
+          <select id="quiz-ancoragem" class="luxury-select" required>
+            <option value="Exclusividade & Tradição">Exclusividade & Tradição Aristocrática</option>
+            <option value="Arquitetura & Design Atemporal">Arquitetura & Design Atemporal</option>
+            <option value="Patrimônio & Preservação de Valor">Patrimônio & Preservação de Valor</option>
+            <option value="Experiência Privativa & Personalização">Experiência Privativa & Personalização</option>
+          </select>
+        </div>
+
+        <!-- Pergunta 4: Região de Atuação -->
+        <div class="quiz-card">
+          <span class="quiz-q-num">Q4</span>
+          <label class="quiz-label">Região / Hub Urbano do Público Alvo:</label>
+          <select id="quiz-regiao" class="luxury-select" required>
+            <option value="sp_jardins_faria_lima">São Paulo — Jardins, Faria Lima & Vila Olímpia</option>
+            <option value="rj_leblon_ipanema">Rio de Janeiro — Leblon, Ipanema & Barra</option>
+            <option value="df_lago_sul">Brasília — Lago Sul & Sudoeste</option>
+            <option value="pr_batel">Curitiba — Batel, Graciosa & Ecoville</option>
+            <option value="mg_lourdes">Belo Horizonte — Lourdes & Belvedere</option>
+          </select>
+        </div>
+
+      </form>
+
+      <div class="panel-actions">
+        <button type="button" class="btn-luxury-outline" id="btn-back-step-1">&larr; Voltar</button>
+        <button type="button" class="btn-luxury-outline" id="btn-run-auto-pipeline" style="border-color: var(--color-gold); color: var(--color-gold);">⚡ Executar Pipeline 100% Autônomo</button>
+        <button type="button" class="btn-luxury" id="btn-run-analysis">Gerar Inteligência & Mockups &rarr;</button>
+      </div>
+    </section>
+
+    <!-- ETAPA 3: INTELIGÊNCIA PREDITIVA DE TRÁFEGO LOCAL -->
+    <section id="step-3-content" class="step-panel">
+      <div class="panel-header">
+        <span class="section-tag">ETAPA 03</span>
+        <h2>Motor Preditivo de Horário Ótimo (Tráfego Local Classe A)</h2>
+        <p>Algoritmo que cruza o modelo de negócio, o perfil de atenção sem ruído corporativo e o tráfego regional.</p>
+      </div>
+
+      <div class="prediction-grid">
+        <!-- Card Destaque de Horário -->
+        <div class="prediction-hero-card">
+          <span class="hero-badge">HORÁRIO DE IMPACTO MÁXIMO</span>
+          <div class="hero-time" id="recommended-time-display">--/--/---- às --:--</div>
+          <div class="hero-metrics">
+            <div class="metric-box">
+              <span class="metric-label">Índice de Confiabilidade</span>
+              <span class="metric-value gold" id="confidence-display">96%</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-label">Ruído Corporativo</span>
+              <span class="metric-value green" id="noise-status-display">Baixo (Janela Nobre)</span>
+            </div>
+          </div>
+          <p class="hero-rationale" id="rationale-display">
+            Calculando cruzamento de matriz urbana...
+          </p>
+        </div>
+
+        <!-- Visualização do Gráfico de Receptividade 24h -->
+        <div class="prediction-chart-card">
+          <h3>Matriz de Receptividade da Classe A por Horário (24h)</h3>
+          <p class="chart-subtitle">Barras iluminadas indicam janelas privativas de lazer/atenta leitura.</p>
+          
+          <div class="hourly-bar-chart" id="bar-chart-container">
+            <!-- Gerado Dinamicamente via Javascript -->
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-actions">
+        <button type="button" class="btn-luxury-outline" id="btn-back-step-2">&larr; Ajustar Quiz</button>
+        <button type="button" class="btn-luxury" id="btn-to-step-4">Ver Opções de Mockup &rarr;</button>
+      </div>
+    </section>
+
+    <!-- ETAPA 4: GERADOR DE MOCKUPS E ESCOLHA -->
+    <section id="step-4-content" class="step-panel">
+      <div class="panel-header">
+        <span class="section-tag">ETAPA 04</span>
+        <h2>Conceitos de Mockups Gerados (Gemini AI Classe A)</h2>
+        <p>Selecione a sua variação de mockup preferida para prosseguir com o disparo agendado.</p>
+      </div>
+
+      <!-- Loading State -->
+      <div id="mockups-loading" class="loading-container hidden">
+        <div class="luxury-spinner"></div>
+        <p class="loading-text">Processando mídia com as regras estéticas <strong>Quiet Luxury & High-Net-Worth</strong> via Gemini AI...</p>
+      </div>
+
+      <!-- Grid de Mockups -->
+      <div id="mockups-grid" class="mockups-grid">
+        <!-- Preenchido via Javascript com os 3 Mockups -->
+      </div>
+
+      <div class="panel-actions">
+        <button type="button" class="btn-luxury-outline" id="btn-back-step-3">&larr; Voltar para Análise</button>
+        <button type="button" class="btn-luxury" id="btn-to-step-5" disabled>Confirmar Mockup Selecionado &rarr;</button>
+      </div>
+    </section>
+
+    <!-- ETAPA 5: AGENDAMENTO E FILA META GRAPH API -->
+    <section id="step-5-content" class="step-panel">
+      <div class="panel-header">
+        <span class="section-tag">ETAPA 05</span>
+        <h2>Agendamento & Fila Meta Graph API</h2>
+        <p>Confirmação da programação da postagem no Instagram/Facebook sem custo de servidores.</p>
+      </div>
+
+      <div class="dispatch-summary-grid">
+        <!-- Card de Confirmação do Post -->
+        <div class="dispatch-card">
+          <h3>Resumo da Publicação Agendada</h3>
+          <div class="summary-item">
+            <span class="summary-label">Mockup Selecionado:</span>
+            <strong id="confirm-mockup-title">Quiet Luxury — Curadoria Minimalista</strong>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Data e Hora do Disparo:</span>
+            <strong id="confirm-schedule-time" class="gold-text">--/--/---- às --:--</strong>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Região Alvo:</span>
+            <span id="confirm-region-name">São Paulo (Jardins & Faria Lima)</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Ancoragem:</span>
+            <span id="confirm-anchor-name">Exclusividade & Tradição</span>
+          </div>
+          
+          <div class="caption-preview-box">
+            <span class="caption-tag">LEGENDA DO INSTAGRAM</span>
+            <p id="confirm-caption-text">...</p>
+          </div>
+
+          <button type="button" class="btn-luxury btn-block" id="btn-confirm-schedule">
+            Agendar Disparo na Meta Graph API
+          </button>
+        </div>
+
+        <!-- Fila de Posts em Tempo Real -->
+        <div class="queue-card">
+          <div class="queue-header">
+            <h3>Fila Local de Disparos</h3>
+            <button type="button" class="btn-refresh" id="btn-refresh-queue">Atualizar Fila</button>
+          </div>
+          <div class="queue-list" id="queue-list-container">
+            <p class="empty-queue">Carregando agendamentos ativas...</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-actions">
+        <button type="button" class="btn-luxury-outline" id="btn-reset-app">Criar Novo Projeto &rarr;</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé Editorial -->
+  <footer class="luxury-footer">
+    <p>Máquina de Propaganda Gratuita &bull; Arquitetura Zero-Cost &bull; Powered by Google Gemini Free API & Meta Graph Container API</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

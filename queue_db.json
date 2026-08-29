@@ -1,0 +1,664 @@
+[
+  {
+    "job_id": "meta_job_1787958595",
+    "created_at": "2026-08-28T20:09:55.970037",
+    "mockup_headline": "O Ápice da Exclusividade em SP",
+    "style_name": "Quiet Luxury — Curadoria Minimalista",
+    "caption": "A verdadeira sofisticação não exige alarde. Ela se manifesta nos detalhes impecáveis e na escolha consciente de viver o extraordinário.\n\nDescubra uma perspectiva refinada para Imóveis de Luxo.\n\n#QuietLuxury #SP #HighNetWorth #EditorialDesign",
+    "value_anchor": "Ancoragem: Exclusividade — Atemporalidade & Distinção",
+    "schedule": {
+      "recommended_datetime": "2026-08-30T12:15:00",
+      "formatted_datetime": "30/08/2026 às 12:15",
+      "confidence_score": 83,
+      "noise_status": "Médio (Janela de Transição)",
+      "business_label": "Imóveis de Alto Padrão / Pent-houses",
+      "region_name": "São Paulo (Jardins & Faria Lima / Vila Olímpia)",
+      "prime_moment": "Lazer Noturno e Finais de Semana (Decisões de Vida / Família)",
+      "rationale": "Algoritmo calibrado para a região de São Paulo (Jardins & Faria Lima / Vila Olímpia). O setor de Imóveis de Alto Padrão / Pent-houses tem pico de conversão em Lazer Noturno e Finais de Semana (Decisões de Vida / Família). Às 12:15, o ruído corporativo da região é Médio (Janela de Transição), garantindo que a atenção do cliente Classe A esteja preservada sem competição com demandas empresariais.",
+      "hourly_matrix": [
+        {
+          "hour": "00:00",
+          "score": 46,
+          "is_best": false
+        },
+        {
+          "hour": "01:00",
+          "score": 48,
+          "is_best": false
+        },
+        {
+          "hour": "02:00",
+          "score": 48,
+          "is_best": false
+        },
+        {
+          "hour": "03:00",
+          "score": 48,
+          "is_best": false
+        },
+        {
+          "hour": "04:00",
+          "score": 46,
+          "is_best": false
+        },
+        {
+          "hour": "05:00",
+          "score": 41,
+          "is_best": false
+        },
+        {
+          "hour": "06:00",
+          "score": 32,
+          "is_best": false
+        },
+        {
+          "hour": "07:00",
+          "score": 31,
+          "is_best": false
+        },
+        {
+          "hour": "08:00",
+          "score": 37,
+          "is_best": false
+        },
+        {
+          "hour": "09:00",
+          "score": 24,
+          "is_best": false
+        },
+        {
+          "hour": "10:00",
+          "score": 12,
+          "is_best": false
+        },
+        {
+          "hour": "11:00",
+          "score": 38,
+          "is_best": false
+        },
+        {
+          "hour": "12:00",
+          "score": 78,
+          "is_best": true
+        },
+        {
+          "hour": "13:00",
+          "score": 75,
+          "is_best": false
+        },
+        {
+          "hour": "14:00",
+          "score": 16,
+          "is_best": false
+        },
+        {
+          "hour": "15:00",
+          "score": 12,
+          "is_best": false
+        },
+        {
+          "hour": "16:00",
+          "score": 10,
+          "is_best": false
+        },
+        {
+          "hour": "17:00",
+          "score": 27,
+          "is_best": false
+        },
+        {
+          "hour": "18:00",
+          "score": 26,
+          "is_best": false
+        },
+        {
+          "hour": "19:00",
+          "score": 32,
+          "is_best": false
+        },
+        {
+          "hour": "20:00",
+          "score": 23,
+          "is_best": false
+        },
+        {
+          "hour": "21:00",
+          "score": 64,
+          "is_best": false
+        },
+        {
+          "hour": "22:00",
+          "score": 39,
+          "is_best": false
+        },
+        {
+          "hour": "23:00",
+          "score": 43,
+          "is_best": false
+        }
+      ]
+    },
+    "meta_payload": {
+      "instagram_container": {
+        "image_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200",
+        "caption": "A verdadeira sofisticação não exige alarde. Ela se manifesta nos detalhes impecáveis e na escolha consciente de viver o extraordinário.\n\nDescubra uma perspectiva refinada para Imóveis de Luxo.\n\n#QuietLuxury #SP #HighNetWorth #EditorialDesign",
+        "user_tags": [],
+        "location_id": "106297386074154",
+        "scheduled_publish_time": 1788102900
+      },
+      "webhook_callback": {
+        "url": "http://localhost:5000/api/webhook/meta-dispatch",
+        "event": "POST_DISPATCH_TRIGGER",
+        "status": "QUEUED"
+      }
+    },
+    "status": "SCHEDULED",
+    "logs": [
+      "Agendado com sucesso para 30/08/2026 às 12:15"
+    ]
+  },
+  {
+    "job_id": "meta_job_1787959374",
+    "created_at": "2026-08-28T20:22:54.411152",
+    "mockup_headline": "O Ápice da Exclusividade em SP",
+    "style_name": "Quiet Luxury — Curadoria Minimalista",
+    "caption": "A verdadeira sofisticação não exige alarde. Ela se manifesta nos detalhes impecáveis e na escolha consciente de viver o extraordinário.\n\nDescubra uma perspectiva refinada para Imóveis de Luxo.\n\n#QuietLuxury #SP-Jardins #HighNetWorth #EditorialDesign",
+    "value_anchor": "Ancoragem: Exclusividade — Atemporalidade & Distinção",
+    "schedule": {
+      "recommended_datetime": "2026-08-30T12:15:00",
+      "formatted_datetime": "30/08/2026 às 12:15",
+      "confidence_score": 83,
+      "noise_status": "Médio (Janela de Transição)",
+      "business_label": "Imóveis de Alto Padrão / Pent-houses",
+      "region_name": "São Paulo (Jardins & Faria Lima / Vila Olímpia)",
+      "prime_moment": "Lazer Noturno e Finais de Semana (Decisões de Vida / Família)",
+      "rationale": "Algoritmo calibrado para a região de São Paulo (Jardins & Faria Lima / Vila Olímpia). O setor de Imóveis de Alto Padrão / Pent-houses tem pico de conversão em Lazer Noturno e Finais de Semana (Decisões de Vida / Família). Às 12:15, o ruído corporativo da região é Médio (Janela de Transição), garantindo que a atenção do cliente Classe A esteja preservada sem competição com demandas empresariais.",
+      "hourly_matrix": [
+        {
+          "hour": "00:00",
+          "score": 46,
+          "is_best": false
+        },
+        {
+          "hour": "01:00",
+          "score": 48,
+          "is_best": false
+        },
+        {
+          "hour": "02:00",
+          "score": 48,
+          "is_best": false
+        },
+        {
+          "hour": "03:00",
+          "score": 48,
+          "is_best": false
+        },
+        {
+          "hour": "04:00",
+          "score": 46,
+          "is_best": false
+        },
+        {
+          "hour": "05:00",
+          "score": 41,
+          "is_best": false
+        },
+        {
+          "hour": "06:00",
+          "score": 32,
+          "is_best": false
+        },
+        {
+          "hour": "07:00",
+          "score": 31,
+          "is_best": false
+        },
+        {
+          "hour": "08:00",
+          "score": 37,
+          "is_best": false
+        },
+        {
+          "hour": "09:00",
+          "score": 24,
+          "is_best": false
+        },
+        {
+          "hour": "10:00",
+          "score": 12,
+          "is_best": false
+        },
+        {
+          "hour": "11:00",
+          "score": 38,
+          "is_best": false
+        },
+        {
+          "hour": "12:00",
+          "score": 78,
+          "is_best": true
+        },
+        {
+          "hour": "13:00",
+          "score": 75,
+          "is_best": false
+        },
+        {
+          "hour": "14:00",
+          "score": 16,
+          "is_best": false
+        },
+        {
+          "hour": "15:00",
+          "score": 12,
+          "is_best": false
+        },
+        {
+          "hour": "16:00",
+          "score": 10,
+          "is_best": false
+        },
+        {
+          "hour": "17:00",
+          "score": 27,
+          "is_best": false
+        },
+        {
+          "hour": "18:00",
+          "score": 26,
+          "is_best": false
+        },
+        {
+          "hour": "19:00",
+          "score": 32,
+          "is_best": false
+        },
+        {
+          "hour": "20:00",
+          "score": 23,
+          "is_best": false
+        },
+        {
+          "hour": "21:00",
+          "score": 64,
+          "is_best": false
+        },
+        {
+          "hour": "22:00",
+          "score": 39,
+          "is_best": false
+        },
+        {
+          "hour": "23:00",
+          "score": 43,
+          "is_best": false
+        }
+      ]
+    },
+    "meta_payload": {
+      "instagram_container": {
+        "image_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&staging_ref=cfa624d9",
+        "caption": "A verdadeira sofisticação não exige alarde. Ela se manifesta nos detalhes impecáveis e na escolha consciente de viver o extraordinário.\n\nDescubra uma perspectiva refinada para Imóveis de Luxo.\n\n#QuietLuxury #SP-Jardins #HighNetWorth #EditorialDesign",
+        "user_tags": [],
+        "location_id": "106297386074154",
+        "scheduled_publish_time": 1788102900
+      },
+      "webhook_callback": {
+        "url": "http://localhost:5000/api/webhook/meta-dispatch",
+        "event": "POST_DISPATCH_TRIGGER",
+        "status": "QUEUED"
+      }
+    },
+    "status": "SCHEDULED",
+    "logs": [
+      "Agendado com sucesso para 30/08/2026 às 12:15"
+    ]
+  },
+  {
+    "job_id": "meta_job_1787959387",
+    "created_at": "2026-08-28T20:23:07.205853",
+    "mockup_headline": "O Ápice da Exclusividade em SP",
+    "style_name": "Quiet Luxury — Curadoria Minimalista",
+    "caption": "A verdadeira sofisticação não exige alarde. Ela se manifesta nos detalhes impecáveis e na escolha consciente de viver o extraordinário.\n\nDescubra uma perspectiva refinada para Imóveis de Luxo.\n\n#QuietLuxury #SP #HighNetWorth #EditorialDesign",
+    "value_anchor": "Ancoragem: Exclusividade — Atemporalidade & Distinção",
+    "schedule": {
+      "recommended_datetime": "2026-08-30T12:15:00",
+      "formatted_datetime": "30/08/2026 às 12:15",
+      "confidence_score": 83,
+      "noise_status": "Médio (Janela de Transição)",
+      "business_label": "Imóveis de Alto Padrão / Pent-houses",
+      "region_name": "São Paulo (Jardins & Faria Lima / Vila Olímpia)",
+      "prime_moment": "Lazer Noturno e Finais de Semana (Decisões de Vida / Família)",
+      "rationale": "Algoritmo calibrado para a região de São Paulo (Jardins & Faria Lima / Vila Olímpia). O setor de Imóveis de Alto Padrão / Pent-houses tem pico de conversão em Lazer Noturno e Finais de Semana (Decisões de Vida / Família). Às 12:15, o ruído corporativo da região é Médio (Janela de Transição), garantindo que a atenção do cliente Classe A esteja preservada sem competição com demandas empresariais.",
+      "hourly_matrix": [
+        {
+          "hour": "00:00",
+          "score": 46,
+          "is_best": false
+        },
+        {
+          "hour": "01:00",
+          "score": 48,
+          "is_best": false
+        },
+        {
+          "hour": "02:00",
+          "score": 48,
+          "is_best": false
+        },
+        {
+          "hour": "03:00",
+          "score": 48,
+          "is_best": false
+        },
+        {
+          "hour": "04:00",
+          "score": 46,
+          "is_best": false
+        },
+        {
+          "hour": "05:00",
+          "score": 41,
+          "is_best": false
+        },
+        {
+          "hour": "06:00",
+          "score": 32,
+          "is_best": false
+        },
+        {
+          "hour": "07:00",
+          "score": 31,
+          "is_best": false
+        },
+        {
+          "hour": "08:00",
+          "score": 37,
+          "is_best": false
+        },
+        {
+          "hour": "09:00",
+          "score": 24,
+          "is_best": false
+        },
+        {
+          "hour": "10:00",
+          "score": 12,
+          "is_best": false
+        },
+        {
+          "hour": "11:00",
+          "score": 38,
+          "is_best": false
+        },
+        {
+          "hour": "12:00",
+          "score": 78,
+          "is_best": true
+        },
+        {
+          "hour": "13:00",
+          "score": 75,
+          "is_best": false
+        },
+        {
+          "hour": "14:00",
+          "score": 16,
+          "is_best": false
+        },
+        {
+          "hour": "15:00",
+          "score": 12,
+          "is_best": false
+        },
+        {
+          "hour": "16:00",
+          "score": 10,
+          "is_best": false
+        },
+        {
+          "hour": "17:00",
+          "score": 27,
+          "is_best": false
+        },
+        {
+          "hour": "18:00",
+          "score": 26,
+          "is_best": false
+        },
+        {
+          "hour": "19:00",
+          "score": 32,
+          "is_best": false
+        },
+        {
+          "hour": "20:00",
+          "score": 23,
+          "is_best": false
+        },
+        {
+          "hour": "21:00",
+          "score": 64,
+          "is_best": false
+        },
+        {
+          "hour": "22:00",
+          "score": 39,
+          "is_best": false
+        },
+        {
+          "hour": "23:00",
+          "score": 43,
+          "is_best": false
+        }
+      ]
+    },
+    "meta_payload": {
+      "instagram_container": {
+        "image_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&staging_ref=3733fe58",
+        "caption": "A verdadeira sofisticação não exige alarde. Ela se manifesta nos detalhes impecáveis e na escolha consciente de viver o extraordinário.\n\nDescubra uma perspectiva refinada para Imóveis de Luxo.\n\n#QuietLuxury #SP #HighNetWorth #EditorialDesign",
+        "user_tags": [],
+        "location_id": "106297386074154",
+        "scheduled_publish_time": 1788102900
+      },
+      "webhook_callback": {
+        "url": "http://localhost:5000/api/webhook/meta-dispatch",
+        "event": "POST_DISPATCH_TRIGGER",
+        "status": "QUEUED"
+      }
+    },
+    "status": "SCHEDULED",
+    "logs": [
+      "Agendado com sucesso para 30/08/2026 às 12:15"
+    ]
+  },
+  {
+    "job_id": "meta_job_1787960931",
+    "created_at": "2026-08-28T20:48:51.935602",
+    "mockup_headline": "Job Concorrente 2",
+    "style_name": null,
+    "caption": null,
+    "value_anchor": null,
+    "schedule": {
+      "recommended_datetime": "2026-08-30T12:05:00",
+      "business_label": "imoveis_luxo"
+    },
+    "meta_payload": {
+      "instagram_container": {
+        "image_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&staging_ref=09b66553",
+        "caption": "",
+        "user_tags": [],
+        "location_id": "106297386074154",
+        "scheduled_publish_time": 1788102300
+      },
+      "webhook_callback": {
+        "url": "http://localhost:5000/api/webhook/meta-dispatch",
+        "event": "POST_DISPATCH_TRIGGER",
+        "status": "QUEUED"
+      }
+    },
+    "status": "SCHEDULED",
+    "logs": [
+      "Agendado com sucesso para None"
+    ]
+  },
+  {
+    "job_id": "meta_job_1787961061",
+    "created_at": "2026-08-28T20:51:01.739633",
+    "mockup_headline": "O Ápice da Exclusividade em SP",
+    "style_name": "Quiet Luxury — Curadoria Minimalista",
+    "caption": "A verdadeira sofisticação não exige alarde. Ela se manifesta nos detalhes impecáveis e na escolha consciente de viver o extraordinário.\n\nDescubra uma perspectiva refinada para Imóveis de Luxo.\n\n#QuietLuxury #SP #HighNetWorth #EditorialDesign",
+    "value_anchor": "Ancoragem: Exclusividade — Atemporalidade & Distinção",
+    "schedule": {
+      "recommended_datetime": "2026-08-30T21:15:00",
+      "formatted_datetime": "30/08/2026 às 21:15",
+      "confidence_score": 95,
+      "noise_status": "Baixo (Janela Nobre Exclusiva)",
+      "business_label": "Imóveis de Alto Padrão / Pent-houses",
+      "region_name": "São Paulo (Jardins & Faria Lima / Vila Olímpia)",
+      "prime_moment": "Lazer Noturno e Finais de Semana (Decisões de Vida / Família)",
+      "rationale": "Algoritmo calibrado para a região de São Paulo (Jardins & Faria Lima / Vila Olímpia). O setor de Imóveis de Alto Padrão / Pent-houses tem pico de conversão em Lazer Noturno e Finais de Semana (Decisões de Vida / Família). Às 21:15, o ruído corporativo da região é Baixo (Janela Nobre Exclusiva), garantindo que a atenção do cliente Classe A esteja preservada sem competição com demandas empresariais.",
+      "hourly_matrix": [
+        {
+          "hour": "00:00",
+          "score": 46,
+          "is_best": false
+        },
+        {
+          "hour": "01:00",
+          "score": 48,
+          "is_best": false
+        },
+        {
+          "hour": "02:00",
+          "score": 48,
+          "is_best": false
+        },
+        {
+          "hour": "03:00",
+          "score": 48,
+          "is_best": false
+        },
+        {
+          "hour": "04:00",
+          "score": 46,
+          "is_best": false
+        },
+        {
+          "hour": "05:00",
+          "score": 41,
+          "is_best": false
+        },
+        {
+          "hour": "06:00",
+          "score": 32,
+          "is_best": false
+        },
+        {
+          "hour": "07:00",
+          "score": 31,
+          "is_best": false
+        },
+        {
+          "hour": "08:00",
+          "score": 37,
+          "is_best": false
+        },
+        {
+          "hour": "09:00",
+          "score": 24,
+          "is_best": false
+        },
+        {
+          "hour": "10:00",
+          "score": 12,
+          "is_best": false
+        },
+        {
+          "hour": "11:00",
+          "score": 38,
+          "is_best": false
+        },
+        {
+          "hour": "12:00",
+          "score": 78,
+          "is_best": false
+        },
+        {
+          "hour": "13:00",
+          "score": 75,
+          "is_best": false
+        },
+        {
+          "hour": "14:00",
+          "score": 16,
+          "is_best": false
+        },
+        {
+          "hour": "15:00",
+          "score": 12,
+          "is_best": false
+        },
+        {
+          "hour": "16:00",
+          "score": 10,
+          "is_best": false
+        },
+        {
+          "hour": "17:00",
+          "score": 27,
+          "is_best": false
+        },
+        {
+          "hour": "18:00",
+          "score": 26,
+          "is_best": false
+        },
+        {
+          "hour": "19:00",
+          "score": 32,
+          "is_best": false
+        },
+        {
+          "hour": "20:00",
+          "score": 23,
+          "is_best": false
+        },
+        {
+          "hour": "21:00",
+          "score": 90,
+          "is_best": true
+        },
+        {
+          "hour": "22:00",
+          "score": 39,
+          "is_best": false
+        },
+        {
+          "hour": "23:00",
+          "score": 43,
+          "is_best": false
+        }
+      ]
+    },
+    "meta_payload": {
+      "instagram_container": {
+        "image_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&staging_ref=2079c2c3",
+        "caption": "A verdadeira sofisticação não exige alarde. Ela se manifesta nos detalhes impecáveis e na escolha consciente de viver o extraordinário.\n\nDescubra uma perspectiva refinada para Imóveis de Luxo.\n\n#QuietLuxury #SP #HighNetWorth #EditorialDesign",
+        "user_tags": [],
+        "location_id": "106297386074154",
+        "scheduled_publish_time": 1788135300
+      },
+      "webhook_callback": {
+        "url": "http://localhost:5000/api/webhook/meta-dispatch",
+        "event": "POST_DISPATCH_TRIGGER",
+        "status": "QUEUED"
+      }
+    },
+    "status": "SCHEDULED",
+    "logs": [
+      "Agendado com sucesso para 30/08/2026 às 21:15"
+    ]
+  }
+]
