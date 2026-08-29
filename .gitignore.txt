@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Dados locais de teste
+*.json
+!package.json
+
+# Variaveis de ambiente
+.env
